@@ -27,3 +27,5 @@ Vi har ingen bestämd gruppledare utan vi förvänar oss att vi alla i gruppen t
 ### Moodboard:
 
 ### Vision:
+
+En mysig kalender där luckorna lägger till något i bilden som bidrar till stämningen och som ligger kvar, så att bilden byggs upp efterhand. 
