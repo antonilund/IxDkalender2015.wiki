@@ -5,23 +5,24 @@ Totalt 24 luckor.
 1. Börjar snöa lite.
 2. Börjar snöa mer. Mer snö lägger sig.
 3. En halvmåne dyker upp. Animation.
-4. Snöar mindre. En stjärna börjar tindra.
+4. Snöar mindre. Stjärnor börjar tindra.
 5. Slutar snöar. Snö ligger kvar.
-6. Börjar snöa igen. En lampa i fönstret tänds.
-7. klä gran
-8. skidor
-9. lucia
-10. decorera taket
-11. månen växer
-12. tomten flyger
-13. lyktor tänds
-14. Björn
-15. Snögubbe
-16. ryker ur skorstenen
-17. dekorera skorstenen
-18. djurögon i skogen
-19. tomten ritar på månen
-20. stjärna i granen. blinkar till
-21. tomten går förbi
-22. Tomte blir uppäten
-22. renar
+6. Börjar snöa igen.
+7. En skidåkare kör bakom huset och lämnar skidspår.
+8. Lyktor tänds.
+9. Granarna får belysning och dekoreras.
+10. Taket dekoreras med ljusslingor på kanterna.
+11. Månen blir till fullmåne.
+12. En snögubbe byggs.
+13. Lucia. Luciatåg kommer och går in i stugan. Lampa i fönstret tänds.
+14. Ryker ut skorstenen.
+15. Skorstenen dekoreras.
+16. Tomte går längs förgrunden. Endast mössan syns.
+17. Djurögon dyker upp i skogen.
+18. Björn dyker upp i skogen och jagar tomten.
+19. Björnen äter upp tomten.
+20. Stjärnor i granarna som blinkar till.
+21. Renar ställer sig utanför stugan.
+22. Stjärnorna på himlen blir fler och börjar tindra.
+23. Månen blir avsevärt större.
+24. Tomten flyger upp framför månen med sina renar och ritar God Jul på den.
