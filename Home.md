@@ -22,10 +22,6 @@ Vi kommer tänka på att ha en öppen och fortlöpande kommunikation i gruppen f
 Förhållande till handledare och partners
 Vi har ingen bestämd gruppledare utan vi förvänar oss att vi alla i gruppen tar ansvar och gör vårt jobb. Vi kommer jobba för att ge handledare full insyn i vårt arbete. gruppkontraktet kan revideras fortlöpande under arbetets gång. 
 
-### Färgschema:
-
-### Moodboard:
-
 ### Vision:
 
 En mysig kalender där luckorna lägger till något i bilden som bidrar till stämningen och som ligger kvar, så att bilden byggs upp efterhand. 
