@@ -21,7 +21,3 @@ Konfliktlösning
 Vi kommer tänka på att ha en öppen och fortlöpande kommunikation i gruppen för att försöka undvika missförstånd och konflikter i så stor utsträckning som möjligt. Så långt som möjligt strävar vi efter konsensus, men om en konflikt uppstår kommer vi låta alla i gruppen säga sin mening och bestämma genom majoritetsbeslut. 
 Förhållande till handledare och partners
 Vi har ingen bestämd gruppledare utan vi förvänar oss att vi alla i gruppen tar ansvar och gör vårt jobb. Vi kommer jobba för att ge handledare full insyn i vårt arbete. gruppkontraktet kan revideras fortlöpande under arbetets gång. 
-
-### Vision:
-
-En mysig kalender där luckorna lägger till något i bilden som bidrar till stämningen och som ligger kvar, så att bilden byggs upp efterhand. 
