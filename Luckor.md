@@ -14,7 +14,7 @@ Totalt 24 luckor.
 10. Taket dekoreras med ljusslingor på kanterna. <
 11. Månen blir till fullmåne.
 12. En snögubbe byggs. <
-13. Lucia. Luciatåg kommer och går in i stugan. Lampa i fönstret tänds.
+13. Lucia. Luciatåg kommer och går in i stugan. Lampa i fönstret tänds. <
 14. Ryker ut skorstenen. <
 15. Skorstenen dekoreras. <
 16. Tomte går längs förgrunden. Endast mössan syns.<
