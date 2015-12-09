@@ -22,7 +22,7 @@ Totalt 24 luckor.
 18. Björn dyker upp i skogen och jagar tomten.<
 19. Björnen äter upp tomten. <
 20. Stjärnor i granarna som blinkar till.
-21. Renar ställer sig utanför stugan.
+21. Renar ställer sig utanför stugan.<
 22. Stjärnorna på himlen blir fler och börjar tindra.
 23. Månen blir avsevärt större. Marschaller tänds.<
 24. Tomten flyger upp framför månen med sina renar och ritar God Jul på den.
