@@ -1,6 +1,5 @@
 ![](https://raw.githubusercontent.com/antonilund/IxDkalender2015/master/mainPage/data/canvas2.png)
 
-<?xml version="1.0" encoding="UTF-8"?>
 <!--
    Color Palette by Paletton.com
 -->
