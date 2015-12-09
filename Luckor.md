@@ -12,7 +12,7 @@ Totalt 24 luckor.
 8. Lyktor tänds. <
 9. Granarna får belysning och dekoreras. <
 10. Taket dekoreras med ljusslingor på kanterna. <
-11. Månen blir till fullmåne. - add click
+11. Månen blir till fullmåne. <
 12. En snögubbe byggs. <
 13. Lucia. Luciatåg kommer och går in i stugan. Lampa i fönstret tänds. <
 14. Ryker ut skorstenen. <
