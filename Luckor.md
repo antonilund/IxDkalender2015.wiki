@@ -10,8 +10,8 @@ Totalt 24 luckor.
 6. Börjar snöa igen. 
 7. En skidåkare kör bakom huset och lämnar skidspår.
 8. Lyktor tänds. <
-9. Granarna får belysning och dekoreras.
-10. Taket dekoreras med ljusslingor på kanterna.
+9. Granarna får belysning och dekoreras. <
+10. Taket dekoreras med ljusslingor på kanterna. <
 11. Månen blir till fullmåne.
 12. En snögubbe byggs. <
 13. Lucia. Luciatåg kommer och går in i stugan. Lampa i fönstret tänds.
@@ -20,7 +20,7 @@ Totalt 24 luckor.
 16. Tomte går längs förgrunden. Endast mössan syns.
 17. Djurögon dyker upp i skogen. <
 18. Björn dyker upp i skogen och jagar tomten.
-19. Björnen äter upp tomten.
+19. Björnen äter upp tomten. <
 20. Stjärnor i granarna som blinkar till.
 21. Renar ställer sig utanför stugan.
 22. Stjärnorna på himlen blir fler och börjar tindra.
