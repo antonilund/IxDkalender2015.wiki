@@ -21,7 +21,7 @@ Totalt 24 luckor.
 17. Djurögon dyker upp i skogen. <
 18. Björn dyker upp i skogen och jagar tomten.<
 19. Björnen äter upp tomten. <
-20. Stjärnor i granarna som blinkar till.
+20. Stjärnor i granarna som blinkar till. (snö på marken) <
 21. Renar ställer sig utanför stugan.<
 22. Stjärnorna på himlen blir fler och börjar tindra.
 23. Månen blir avsevärt större. Marschaller tänds.<
