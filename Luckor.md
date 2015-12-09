@@ -17,9 +17,9 @@ Totalt 24 luckor.
 13. Lucia. Luciatåg kommer och går in i stugan. Lampa i fönstret tänds.
 14. Ryker ut skorstenen. <
 15. Skorstenen dekoreras.
-16. Tomte går längs förgrunden. Endast mössan syns.
+16. Tomte går längs förgrunden. Endast mössan syns.<
 17. Djurögon dyker upp i skogen. <
-18. Björn dyker upp i skogen och jagar tomten.
+18. Björn dyker upp i skogen och jagar tomten.<
 19. Björnen äter upp tomten. <
 20. Stjärnor i granarna som blinkar till.
 21. Renar ställer sig utanför stugan.
