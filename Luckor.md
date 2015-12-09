@@ -4,7 +4,7 @@ Totalt 24 luckor.
 
 1. Börjar snöa lite. <
 2. Börjar snöa mer. <
-3. En halvmåne dyker upp. Animation.
+3. En halvmåne dyker upp. Animation.<
 4. Snöar mindre. Stjärnor börjar tindra. <
 5. Slutar snöar. Snö ligger kvar.
 6. Börjar snöa igen. 
@@ -24,5 +24,5 @@ Totalt 24 luckor.
 20. Stjärnor i granarna som blinkar till.
 21. Renar ställer sig utanför stugan.
 22. Stjärnorna på himlen blir fler och börjar tindra.
-23. Månen blir avsevärt större. Marschaller tänds.
+23. Månen blir avsevärt större. Marschaller tänds.<
 24. Tomten flyger upp framför månen med sina renar och ritar God Jul på den.
