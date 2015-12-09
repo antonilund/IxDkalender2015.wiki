@@ -7,7 +7,7 @@ Totalt 24 luckor.
 3. En halvmåne dyker upp. Animation.<
 4. Snöar mindre. Stjärnor börjar tindra. <
 5. Slutar snöar. Snö ligger kvar. <
-6. Börjar snöa igen. 
+6. snö på marken <
 7. En skidåkare kör bakom huset och lämnar skidspår.
 8. Lyktor tänds. <
 9. Granarna får belysning och dekoreras. <
@@ -21,7 +21,7 @@ Totalt 24 luckor.
 17. Djurögon dyker upp i skogen. <
 18. Björn dyker upp i skogen och jagar tomten.<
 19. Björnen äter upp tomten. <
-20. Stjärnor i granarna som blinkar till. (snö på marken) <
+20. Stjärnor i granarna som blinkar till.
 21. Renar ställer sig utanför stugan.<
 22. Stjärnorna på himlen blir fler och börjar tindra.
 23. Månen blir avsevärt större. Marschaller tänds.<
